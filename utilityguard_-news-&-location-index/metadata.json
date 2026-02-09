@@ -1,0 +1,7 @@
+{
+  "name": "UtilityGuard: News & Location Index",
+  "description": "A real-time monitoring dashboard for utility-related events (power, water, logistics) across India, using AI-driven location and category extraction.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
